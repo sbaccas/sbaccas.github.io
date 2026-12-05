@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <rect width="400" height="250" fill="#050505" />
+  <g stroke="#2a2a2a" stroke-width="1" fill="none">
+    <line x1="20" y1="220" x2="380" y2="220" />
+    <line x1="20" y1="32" x2="380" y2="32" />
+  </g>
+  <text x="24" y="22" fill="#888888" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="1">AZURE DDOS PROTECTION · TRAFFIC SIMULATOR LAB</text>
+
+  <!-- Traffic Generators -->
+  <g font-family="IBM Plex Mono, monospace" font-size="8" fill="#d4d4d4">
+    <rect x="24" y="54" width="84" height="30" rx="3" fill="#0d0d0d" stroke="#555555" />
+    <text x="66" y="72" text-anchor="middle">GEN-VM-01</text>
+
+    <rect x="24" y="96" width="84" height="30" rx="3" fill="#0d0d0d" stroke="#555555" />
+    <text x="66" y="114" text-anchor="middle">GEN-VM-02</text>
+
+    <rect x="24" y="138" width="84" height="30" rx="3" fill="#0d0d0d" stroke="#555555" />
+    <text x="66" y="156" text-anchor="middle">GEN-VM-N</text>
+  </g>
+
+  <!-- Arrows into Scrubbing Shield -->
+  <g stroke="#888888" stroke-width="1.2" stroke-dasharray="3 2">
+    <line x1="108" y1="69" x2="158" y2="108" />
+    <line x1="108" y1="111" x2="158" y2="111" />
+    <line x1="108" y1="153" x2="158" y2="114" />
+  </g>
+
+  <!-- Azure DDoS Scrubbing Box -->
+  <rect x="160" y="66" width="102" height="90" rx="4" fill="#111111" stroke="#f0f0f0" stroke-width="1.4" />
+  <text x="211" y="88" text-anchor="middle" fill="#ffffff" font-family="IBM Plex Mono, monospace" font-size="8.5" font-weight="600">AZURE DDOS</text>
+  <text x="211" y="101" text-anchor="middle" fill="#a8a8a8" font-family="IBM Plex Mono, monospace" font-size="7.5">SCRUBBING</text>
+  <!-- Mini spike mitigation sparkline -->
+  <line x1="172" y1="138" x2="250" y2="138" stroke="#444444" stroke-width="1" />
+  <line x1="172" y1="126" x2="250" y2="126" stroke="#777777" stroke-width="0.8" stroke-dasharray="2 2" />
+  <polyline points="172,137 185,135 196,112 206,125 220,127 250,136" fill="none" stroke="#f0f0f0" stroke-width="1.4" />
+  <text x="211" y="150" text-anchor="middle" fill="#777777" font-family="IBM Plex Mono, monospace" font-size="6.8">MITIGATION TRIGGER</text>
+
+  <!-- Clean Traffic Arrow -->
+  <line x1="262" y1="111" x2="296" y2="111" stroke="#f0f0f0" stroke-width="1.5" />
+  <polygon points="296,111 289,107 289,115" fill="#f0f0f0" />
+
+  <!-- Protected VNet -->
+  <rect x="298" y="74" width="78" height="74" rx="4" fill="#0d0d0d" stroke="#888888" stroke-dasharray="4 2" />
+  <text x="337" y="96" text-anchor="middle" fill="#f0f0f0" font-family="IBM Plex Mono, monospace" font-size="8">VNET</text>
+  <rect x="308" y="106" width="58" height="30" rx="2" fill="#161616" stroke="#555555" />
+  <text x="337" y="124" text-anchor="middle" fill="#d4d4d4" font-family="IBM Plex Mono, monospace" font-size="7.5">APP / LB</text>
+
+  <text x="24" y="238" fill="#777777" font-family="IBM Plex Mono, monospace" font-size="8.5">SYN / UDP FLOOD TELEMETRY</text>
+  <text x="256" y="238" fill="#777777" font-family="IBM Plex Mono, monospace" font-size="8.5">POLICY TUNING · AZURE MONITOR</text>
+</svg>
